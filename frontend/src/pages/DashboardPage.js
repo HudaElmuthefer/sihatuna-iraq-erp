@@ -208,12 +208,12 @@ export default function DashboardPage() {
     },
     {
       key: 'medical-codes',
-      title: lang === 'ar' ? 'رموز التصنيف ICD-11' : 'Medical Codes',
+      title: lang === 'ar' ? 'رموز التصنيف ICD-10' : 'Medical Codes',
       icon: '🏷️',
       route: '/medical-codes',
       image: CURVED_PAGE_IMAGES['medical-codes'],
       thumb: CURVED_PAGE_THUMBNAILS['medical-codes'],
-      desc: lang === 'ar' ? 'دليل الترميز الطبي الدولي والتشخيصات المعتمدة' : 'WHO ICD-11 Standardized Medical Coding',
+      desc: lang === 'ar' ? 'دليل الترميز الطبي الدولي والتشخيصات المعتمدة' : 'WHO ICD-10 Standardized Medical Coding',
       // Right Upper Elevated
       radialPos: { x: 310, y: -205, rot: -2, w: 200, h: 118 }
     },
